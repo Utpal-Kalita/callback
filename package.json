@@ -1,0 +1,17 @@
+{
+  "name": "callback",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Missed-call follow-up for owner-operated HVAC companies. Simulated prototype.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 execute callback-db --local --file=./schema.sql",
+    "db:remote": "wrangler d1 execute callback-db --remote --file=./schema.sql"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "wrangler": "^3.99.0"
+  }
+}
