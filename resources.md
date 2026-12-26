@@ -4,7 +4,7 @@ Starting points used to build and scope this prototype. All links were checked o
 
 ## The plan this came from
 
-- Original zero-budget plan for CallBack (offer, pricing, 14-day sprint, 90-day milestones), shared by Utpal Kalita: https://chatgpt.com/s/t_6b2fcfd6c49881918be84f662037be98
+- Original zero-budget plan for CallBack (offer, pricing, 14-day sprint, 90-day milestones), https://chatgpt.com/s/t_6b2fcfd6c49881918be84f662037be98
 
 ## Telephony and compliance (the next build step)
 

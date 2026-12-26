@@ -160,7 +160,6 @@ function shell({ title, active, body, script = '' }) {
 ${body}
 <footer class="site"><div class="wrap">
   <div>CallBack · missed-call follow-up for small HVAC companies · simulated prototype, no live telephony</div>
-  <div><a href="https://github.com/Utpal-Kalita/callback">Source on GitHub</a></div>
 </div></footer>
 <div class="toast" id="toast"></div>
 <script>${script}</script>

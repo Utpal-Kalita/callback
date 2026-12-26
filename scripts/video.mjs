@@ -56,7 +56,7 @@ await page.setContent(card(
   `<p class="eyebrow">CallBack · simulated prototype</p>
    <h1>A missed call<br>is a lost job.</h1>
    <p>Missed-call follow-up for owner-operated HVAC companies. Every call and text in this demo is simulated.</p>`,
-  '', 'Built by Utpal Kalita · December 2026'
+  '', 'CallBack · 2026'
 ), { waitUntil: 'load' });
 await hold('CallBack: missed-call follow-up for HVAC contractors. This is a simulated prototype.', 6000);
 
@@ -127,7 +127,7 @@ await page.setContent(card(
   `<p class="eyebrow">What is next</p>
    <h1>Connect a<br>real number.</h1>
    <p>The next build step is a US number with A2P 10DLC registration, consent capture and STOP handling. Until then, nothing here sends a real text.</p>`,
-  '', 'github.com/Utpal-Kalita/callback'
+  '', 'CallBack · simulated prototype · no live telephony'
 ), { waitUntil: 'load' });
 await hold('Next: a real US number, carrier registration and consent. Then one contractor, one week, real calls.', 6000);
 
