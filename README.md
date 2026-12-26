@@ -88,6 +88,12 @@ src/index.js     Worker router, API, and the Durable Object that owns the SQLite
 src/pages.js     Landing page, simulator and dashboard, server-rendered
 src/sms.js       Message templates, scenarios, urgency classification
 schema.sql       The same schema as plain SQL, for reference
-scripts/         Playwright screenshot and demo-video capture
+scripts/         Playwright screenshot and demo-video capture; verify_email.py for SMTP-level address checks
 docs/            Prospect list (public business listings) and demo script
 ```
+
+## Checking an address before sending to it
+
+`scripts/verify_email.py` looks up a domain's MX records, connects to its mail exchanger and asks whether a mailbox exists (`RCPT TO`), without sending anything. It needs `pip install dnspython` and outbound port 25.
+
+Known limitation: this environment blocks outbound port 25, so the checker cannot reach recipient mail servers from here. It returns `unknown` for every address, including addresses already known to be dead. Run it from a host with port 25 open, or use an email-verification API, before trusting it as a gate.
